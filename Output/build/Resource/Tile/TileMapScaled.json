@@ -1,0 +1,14 @@
+{ "columns":15,
+ "image":"TileMapScaled.bmp",
+ "imageheight":480,
+ "imagewidth":480,
+ "margin":0,
+ "name":"TileMapScaled",
+ "spacing":0,
+ "tilecount":225,
+ "tiledversion":"1.11.2",
+ "tileheight":32,
+ "tilewidth":32,
+ "type":"tileset",
+ "version":"1.10"
+}

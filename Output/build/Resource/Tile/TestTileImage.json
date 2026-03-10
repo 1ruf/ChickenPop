@@ -1,0 +1,14 @@
+{ "columns":52,
+ "image":"TestTileImage.bmp",
+ "imageheight":971,
+ "imagewidth":1665,
+ "margin":0,
+ "name":"TestTileImage",
+ "spacing":0,
+ "tilecount":1560,
+ "tiledversion":"1.11.2",
+ "tileheight":32,
+ "tilewidth":32,
+ "type":"tileset",
+ "version":"1.10"
+}
